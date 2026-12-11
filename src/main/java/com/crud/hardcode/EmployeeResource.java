@@ -1,4 +1,4 @@
-package com.haranath;
+package com.haranath.crudhardcode;
 
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.DELETE;
@@ -21,22 +21,27 @@ public class EmployeeResource {
 
     private static final List<Employee> employees = new ArrayList<>();
 
-    static {
-        employees.add(new Employee(1L, "Haranath", "IT"));
-        employees.add(new Employee(2L, "Ravi", "HR"));
-    }
+//    static
+//    {
+//        employees.add(new Employee(1L, "Haranath", "IT"));
+//        employees.add(new Employee(2L, "Ravi", "HR"));
+//    }
 
     @GET
-    public List<Employee> getAllEmployees() {
+    public List<Employee> getAllEmployees()
+    {
         return employees;
     }
 
     @GET
     @Path("/{id}")
-    public Response getEmployeeById(@PathParam("id") Long id) {
+    public Response getEmployeeById(@PathParam("id") Long id)
+    {
 
-        for (Employee employee : employees) {
-            if (employee.id.equals(id)) {
+        for (Employee employee : employees)
+        {
+            if (employee.id.equals(id))
+            {
                 return Response.ok(employee).build();
             }
         }
