@@ -1,4 +1,4 @@
-package com.haranath.crudhardcode;
+package crud;
 
 import io.quarkus.test.junit.QuarkusIntegrationTest;
 

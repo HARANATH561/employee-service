@@ -1,4 +1,4 @@
-package com.haranath.crudhardcode;
+package com.crud.hardcode;
 
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.DELETE;

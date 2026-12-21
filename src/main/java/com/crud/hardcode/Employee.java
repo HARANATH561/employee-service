@@ -1,4 +1,4 @@
-package com.haranath.crudhardcode;
+package com.crud.hardcode;
 
 public class Employee {
 
