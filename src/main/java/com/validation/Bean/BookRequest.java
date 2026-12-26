@@ -1,4 +1,4 @@
-package com.validation;
+package com.validation.Bean;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;

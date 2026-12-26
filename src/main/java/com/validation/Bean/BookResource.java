@@ -1,4 +1,4 @@
-package com.validation;
+package com.validation.Bean;
 
 import jakarta.validation.Valid;
 import jakarta.ws.rs.Consumes;
